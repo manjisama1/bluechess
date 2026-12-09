@@ -1,0 +1,1 @@
+{ "name": "bluechess", "version": "1.0.0", "main": "chess-server.js", "scripts": { "start": "node chess-server.js" }, "dependencies": { "chess.js": "^1.0.0", "ws": "^8.0.0" } }
